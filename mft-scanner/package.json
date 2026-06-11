@@ -1,0 +1,27 @@
+{
+  "name": "mft-scanner",
+  "version": "1.0.0",
+  "description": "Native Rust MFT scanner for blazing fast disk traversal",
+  "main": "index.js",
+  "napi": {
+    "name": "mft-scanner",
+    "triples": {
+      "defaults": true,
+      "additional": [
+        "x86_64-pc-windows-msvc"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">= 10"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.4"
+  },
+  "scripts": {
+    "artifacts": "napi artifacts",
+    "build": "napi build --platform --release",
+    "build:debug": "napi build --platform",
+    "prepublishOnly": "napi prepublish -t npm"
+  }
+}
